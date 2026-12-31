@@ -2,6 +2,8 @@ import React from 'react'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import { useLocation , Routes, Route } from 'react-router-dom'
+import Home from './pages/Home'
+
 
 const App = () => {
   const isOwnerPath = useLocation().pathname.includes("owner")
@@ -10,7 +12,7 @@ const App = () => {
       {!isOwnerPath &&<Navbar/>}
       <div className='min-h-[70vh]'>
         <Routes>
-          <Route path='/' element={<Hero/>}/>
+          <Route path='/' element={<Home/>}/>
         </Routes>
       </div>
       
