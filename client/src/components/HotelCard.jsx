@@ -1,5 +1,6 @@
 import React from "react";
 import { Link } from "react-router-dom";
+import { assets } from "../assets/assets";
 
 const HotelCard = ({ room, index }) => {
   return (
@@ -25,7 +26,7 @@ const HotelCard = ({ room, index }) => {
             {room.hotel.name}
           </p>
           <div className="flex items-center gap-1">
-            <img src={assets.startIconFilled} alt="star-icon" /> 4.5
+            <img src={assets.starIconFilled} alt="star icon" /> 4.5
           </div>
         </div>
         <div className="flex items-center gap-1 text-sm">
